@@ -1,0 +1,57 @@
+# 非商业使用许可（Non-Commercial License）
+
+版权所有 (c) 2026 edz017
+
+## 你可以自由做的事
+
+只要**不用于商业目的**，以下行为全部允许，无需事先申请：
+
+- **使用**：个人使用、学习、研究、内部测试
+- **修改**：改代码、改逻辑、裁剪功能、适配自己的卡库
+- **分发**：原样或修改后分发，包括打包进你自己的项目
+- **合并**：并入其他开源或私有项目
+- **私用部署**：放在自己的电脑、自己的服务器上跑
+
+## 你需要遵守的
+
+**1. 保留署名**
+分发时必须保留本许可文件和原始的版权声明，注明原作者。
+
+**2. 不得商用**
+以下情形**需要单独获得书面授权**：
+
+- 出售本软件，或把本软件作为付费商品/付费服务的一部分
+- 把本软件打包进商业产品（含付费插件、付费会员功能、商业 SaaS）
+- 用本软件提供收费服务（含代测、代写卡、付费咨询）
+- 任何以营利为目的的使用
+
+**3. 修改版要说明**
+如果你改了代码并分发，请注明「基于原项目修改」，并说明改了哪些地方，避免别人误以为是原版。
+
+## 免责声明
+
+本软件按「现状」提供，不附带任何明示或暗示的担保，包括但不限于对适销性、特定用途适用性和非侵权性的担保。
+
+在任何情况下，作者或版权持有人均不对任何索赔、损害或其他责任负责，无论是在合同诉讼、侵权行为还是其他方面，产生于、源于或与本软件或本软件的使用或其他交易有关。
+
+**特别提醒**：本工具会调用第三方模型接口，产生费用由使用者自行承担。本工具不存储、不上传你的 API 密钥和人物卡内容；所有数据处理都在你本机完成。
+
+## 想商用怎么办
+
+需要商业授权，请联系仓库所有者商议。
+
+---
+
+# Non-Commercial License
+
+Copyright (c) 2026 edz017
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software **for non-commercial purposes only**, including without limitation the rights to use, copy, modify, merge, publish, distribute, and sublicense, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+2. **Commercial use is not permitted** without prior written permission from the copyright holder. Commercial use includes, but is not limited to: selling the Software, bundling it into a paid product or paid service, or using it to provide paid services.
+
+3. Modified versions must be clearly marked as modified, with a description of the changes.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
