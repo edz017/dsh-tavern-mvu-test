@@ -1,0 +1,5 @@
+{
+  "baseURL": "https://api.deepseek.com",
+  "apiKey": "sk-替换成你自己的密钥",
+  "model": "deepseek-chat"
+}

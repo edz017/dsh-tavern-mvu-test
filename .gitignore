@@ -1,0 +1,7 @@
+# 本地配置（含密钥，别提交）
+scripts/config.json
+
+# 工具运行时产生的报告目录
+/scripts/reports/
+*.log
+*.tmp

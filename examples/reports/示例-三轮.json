@@ -1,0 +1,88 @@
+{
+  "card": "示例卡",
+  "file": "示例卡.json",
+  "engine": "pure-node",
+  "startedAt": "2026-01-01T00:00:00.000Z",
+  "opening": "first_mes",
+  "initialState": {
+    "好感度": 12,
+    "阶段": "眼熟",
+    "恋爱进度": { "牵手": "未", "拥抱": "未" }
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "好感度": { "type": "number", "required": true },
+      "阶段": { "type": "string", "required": true },
+      "恋爱进度": {
+        "type": "object",
+        "properties": {
+          "牵手": { "type": "string", "required": true },
+          "拥抱": { "type": "string", "required": true }
+        },
+        "extensible": false,
+        "recursiveExtensible": false,
+        "required": true
+      }
+    },
+    "extensible": false,
+    "recursiveExtensible": false,
+    "required": true,
+    "strictSet": true
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "input": "（她坐在窗边看书。我把一杯热茶放到她手边。）\"喝点热的。\"",
+      "ms": 3200,
+      "ok": true,
+      "prose": "（这里是模型写的正文，报告原样保存，供你判断人设与文风。）",
+      "verdict": "variable-updated",
+      "changes": [
+        { "operation": "replace", "path": "/好感度", "before": 12, "after": 14 },
+        { "operation": "replace", "path": "/阶段", "before": "眼熟", "after": "眼熟" }
+      ],
+      "failures": [],
+      "before": { "好感度": 12, "阶段": "眼熟", "恋爱进度": { "牵手": "未", "拥抱": "未" } },
+      "after": { "好感度": 14, "阶段": "眼熟", "恋爱进度": { "牵手": "未", "拥抱": "未" } }
+    },
+    {
+      "round": 2,
+      "input": "（下台阶时我伸手扶了她一把。）\"小心。\"",
+      "ms": 2800,
+      "ok": true,
+      "prose": "（模型写的正文。）",
+      "verdict": "variable-updated",
+      "changes": [
+        { "operation": "replace", "path": "/好感度", "before": 14, "after": 15 },
+        { "operation": "replace", "path": "/恋爱进度/牵手", "before": "未", "after": "已" }
+      ],
+      "failures": [],
+      "before": { "好感度": 14, "阶段": "眼熟", "恋爱进度": { "牵手": "未", "拥抱": "未" } },
+      "after": { "好感度": 15, "阶段": "眼熟", "恋爱进度": { "牵手": "已", "拥抱": "未" } }
+    },
+    {
+      "round": 3,
+      "input": "（回到楼里，我停下脚步看着她。）\"今天很高兴。\"",
+      "ms": 2500,
+      "ok": true,
+      "prose": "（模型写的正文。）",
+      "verdict": "variable-unchanged",
+      "changes": [],
+      "failures": [],
+      "before": { "好感度": 15, "阶段": "眼熟", "恋爱进度": { "牵手": "已", "拥抱": "未" } },
+      "after": { "好感度": 15, "阶段": "眼熟", "恋爱进度": { "牵手": "已", "拥抱": "未" } }
+    }
+  ],
+  "model": "示例模型",
+  "modelSource": "config.json",
+  "baseURL": "https://api.example.com",
+  "finalState": {
+    "好感度": 15,
+    "阶段": "眼熟",
+    "恋爱进度": { "牵手": "已", "拥抱": "未" }
+  },
+  "finishedAt": "2026-01-01T00:00:09.000Z",
+  "variableSummary": { "rounds": 3, "updated": 2, "unchanged": 1, "failed": 0 },
+  "ok": true
+}
